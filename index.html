@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Responsive Portfolio Website With Sidbar Navigation</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    </head>
+
+    <body>
+        <!--Will disappear when mobile-->
+        <div class="topnav">
+            <div class="logo">
+                <h2>Chanace Linnsay</h2>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.facebook.com/chi.berdin"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/lyxvnsent/"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+
+        <div class="menu-icons">
+            <i class="fa fa-bars"></i>
+        </div>
+
+        <ul class="navbar">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Me</a></li>
+            <li><a href="#">What I Do</a></li>
+            <li><a href="#">Resume</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+
+    <div class="header">
+        <div class="wrapper">
+            <div class="sidebar">
+                <div class="profile">
+                    <img src="profile.png" alt="Chanace Linnsay">
+                    <h2>Chanace Linnsay</h2>
+                </div>
+                <ul class="nav">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Me</a></li>
+                    <li><a href="#">What I Do</a></li>
+                    <li><a href="#">Resume</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+                <div class="social">
+                    <a href="https://www.facebook.com/chi.berdin"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/lyxvnsent/"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-content">
+                <h4>Welcome</h4>
+                <h1>I'm <span class="input"></span></h1>
+                <h4>Student of Technological University of the Philippines Visayas<h4>
+                <a href="#" class="btn">Contact Me</a>
+            </div>
+        </div>
+    </div>
+
+    <!--TYPING EFFECT-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.10/typed.min.js"></script>
+    <script>
+        var typed=new Typed(".input", {
+            strings:["Chanace Linnsay", "a Computer Engineer", "a Student", "a Graphic Designer"],
+            typeSpeed:65,
+            backSpeed:55,
+            loop:true
+        })
+    </script>
+
+    <script>
+    const hamburgerMenu = document.querySelector('.menu-icons .fa-bars');
+    const sidebarElement = document.querySelector('.sidebar');
+
+    hamburgerMenu.addEventListener('click', () => {
+        sidebarElement.classList.toggle('active');
+    });
+</script>
+</script>
+
+
+
+
+    </body>
+</html>
